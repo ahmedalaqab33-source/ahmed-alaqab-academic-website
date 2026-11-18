@@ -1,0 +1,41 @@
+# Ahmed Alaqab — static academic website source
+
+Original HTML/CSS website by Ahmed Alaqab. This is a separate static website implementation,
+not a copy of the GitHub profile repository. It links to that profile and existing software.
+The owner confirmed code ownership and MIT public-release authorization.
+
+## Functionality and requirements
+
+One responsive HTML page with inline CSS, research interests, owner-supplied publication
+references, professional links, section navigation, keyboard focus styles and a small original
+SVG favicon. No JavaScript, trackers, external stylesheets, hosted-data backend, credentials
+or dependency installation is required. Python is optional for local serving/tests.
+
+Open index.html directly in a browser, or from the repository root run:
+
+```text
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+Then open http://127.0.0.1:8000. This serves only the local static files until stopped.
+No deployment or change to the existing hosted website occurs by publishing this source.
+
+## Content and verification scope
+
+The HTML and favicon are preserved byte-for-byte from the owner's prior website source.
+The page is a historical snapshot and currently lists only the earlier CSV pipeline.
+Biography/publication metadata are owner-supplied; this code release does not independently
+certify credentials, authorship, journal acceptance or DOI availability. External DOI retrieval
+was unavailable during this review, so external-link availability is not claimed as tested.
+No article full text, abstract, figure, clinical data or third-party branding asset is bundled.
+
+Run `python -B -m unittest discover -s tests -v` for static structure checks. See
+docs/VERIFICATION.md for observed results. These checks are not a complete accessibility
+or cross-browser audit. Manual review before any later deployment remains appropriate.
+
+## Attribution, data and maintenance
+
+MIT license, copyright Ahmed Alaqab; external destinations retain their own terms. Hosting
+configuration and prior Git history are excluded. SOURCE_PROVENANCE.json records source hashes.
+No scientific validation is claimed for this communication artifact. Cite the repository and
+commit if reusing its code; no research DOI is assigned. Use GitHub Issues for maintenance.

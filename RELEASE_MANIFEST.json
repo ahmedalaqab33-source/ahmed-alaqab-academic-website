@@ -1,0 +1,72 @@
+{
+  "project": "ahmed-alaqab-academic-website",
+  "self_policy": "RELEASE_MANIFEST.json explicitly permitted and excluded from its own hashes",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "git_blob": "fa1385d99a319b43c06f5309d1aae9fdd3adea46"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 98,
+      "sha256": "6d93c75fe94d6f3b27eafd5be4a52b4539e8256d0f0c382ede768d519a333e0c",
+      "git_blob": "be4144fc2fd701ee99084a3c0ba135564fc244e8"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 333,
+      "sha256": "acf42cf28e45ba53c8f0213749e85f72db6a09f2679909cb0e4659eb5a5ffaff",
+      "git_blob": "fa9d436bba99db704fae619b5478d406fad0a726"
+    },
+    {
+      "path": "DATA_AVAILABILITY.md",
+      "bytes": 718,
+      "sha256": "27304778c8607892294944f15687b6855904ff2255970093e817e33c963cdf6c",
+      "git_blob": "3bd577d3d8873299be009b7bc09e3aba748b2540"
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "bytes": 613,
+      "sha256": "936b5cf34e00e08a0f3ee75ebefeb8b1182b5263f9882d758bf6b8fda6ca24b5",
+      "git_blob": "5d5a89f7d55678e25bc6ad70b5c86a60a16cf1e2"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 197,
+      "sha256": "3a9e2af3a2e9d422ac8e9acc6531fe3e214efc704973b36cdd10a5c27662dd4b",
+      "git_blob": "d4007d46c2a80468ddf66f7568e81b536d848ab2"
+    },
+    {
+      "path": "index.html",
+      "bytes": 4933,
+      "sha256": "9deea06b069b1e8dd93d8f487a2534abb181db5d3223f0005e5ac7626a868fe8",
+      "git_blob": "e00b00e02cad17365e55ac7fbf2091134cb23327"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1069,
+      "sha256": "45b142350a72daabdf5f8129bafc6ca2ac31d0ef515bcb77afec31a340eed665",
+      "git_blob": "0fe692c22972802891b34defffd352c2e7f16473"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2270,
+      "sha256": "b9f83a75b6927b37f5ceb040007da07b4ea904b6e58a54ce7b71675226077d4a",
+      "git_blob": "433f4df3927cd95e9b17016b25cf59b016718587"
+    },
+    {
+      "path": "SOURCE_PROVENANCE.json",
+      "bytes": 588,
+      "sha256": "3d439b5baad1452066fc71cc4e95e354272c3252b182ebe672921edf4e5f56fc",
+      "git_blob": "b1b7f9613f9c3837017a91868ca6dee1eca1728f"
+    },
+    {
+      "path": "tests/test_static_site.py",
+      "bytes": 1712,
+      "sha256": "829004fbfec13087213fb84820ec15fb768def60517d8e9e78b8122b1c15b4fe",
+      "git_blob": "619ebf4afbef494aaeaea76287382b2da3c97436"
+    }
+  ]
+}

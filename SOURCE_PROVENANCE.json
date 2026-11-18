@@ -1,0 +1,17 @@
+{
+  "schema": "source-provenance/1",
+  "files": [
+    {
+      "path": "index.html",
+      "original_sha256": "9deea06b069b1e8dd93d8f487a2534abb181db5d3223f0005e5ac7626a868fe8",
+      "release_sha256": "9deea06b069b1e8dd93d8f487a2534abb181db5d3223f0005e5ac7626a868fe8",
+      "changes": "None; byte-preserved"
+    },
+    {
+      "path": "favicon.svg",
+      "original_sha256": "3a9e2af3a2e9d422ac8e9acc6531fe3e214efc704973b36cdd10a5c27662dd4b",
+      "release_sha256": "3a9e2af3a2e9d422ac8e9acc6531fe3e214efc704973b36cdd10a5c27662dd4b",
+      "changes": "None; byte-preserved"
+    }
+  ]
+}
