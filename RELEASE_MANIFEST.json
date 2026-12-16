@@ -16,9 +16,9 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 333,
-      "sha256": "acf42cf28e45ba53c8f0213749e85f72db6a09f2679909cb0e4659eb5a5ffaff",
-      "git_blob": "fa9d436bba99db704fae619b5478d406fad0a726"
+      "bytes": 446,
+      "sha256": "862bed49f7194858ba19ca3f9c70ecc367395180b9be0b8c580fba65defad366",
+      "git_blob": "c562943fd31e7c369fecb4fc67d2468772b5b733"
     },
     {
       "path": "DATA_AVAILABILITY.md",
@@ -40,9 +40,9 @@
     },
     {
       "path": "index.html",
-      "bytes": 4933,
-      "sha256": "9deea06b069b1e8dd93d8f487a2534abb181db5d3223f0005e5ac7626a868fe8",
-      "git_blob": "e00b00e02cad17365e55ac7fbf2091134cb23327"
+      "bytes": 5550,
+      "sha256": "1fc3f614abfaa47e09d3d1e8b21c353826eebf8bbf17726e9b4e811793e2647f",
+      "git_blob": "2a811a1b142aff3306881757f76175a543530142"
     },
     {
       "path": "LICENSE",
@@ -58,9 +58,9 @@
     },
     {
       "path": "SOURCE_PROVENANCE.json",
-      "bytes": 588,
-      "sha256": "3d439b5baad1452066fc71cc4e95e354272c3252b182ebe672921edf4e5f56fc",
-      "git_blob": "b1b7f9613f9c3837017a91868ca6dee1eca1728f"
+      "bytes": 633,
+      "sha256": "09d14fd62118737a543c27949592a9d432f799d0ccd0ab3c7229084d985bc524",
+      "git_blob": "d96ca45bed2716e124b36855e43583de69e68b80"
     },
     {
       "path": "tests/test_static_site.py",

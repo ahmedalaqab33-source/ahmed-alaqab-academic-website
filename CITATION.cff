@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Alaqab
     given-names: Ahmed
-version: 0.1.0
+    orcid: "https://orcid.org/0009-0000-3586-3242"
+url: "https://github.com/ahmedalaqab33-source/ahmed-alaqab-academic-website"
 license: MIT
 repository-code: "https://github.com/ahmedalaqab33-source/ahmed-alaqab-academic-website"

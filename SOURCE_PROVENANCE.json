@@ -4,8 +4,8 @@
     {
       "path": "index.html",
       "original_sha256": "9deea06b069b1e8dd93d8f487a2534abb181db5d3223f0005e5ac7626a868fe8",
-      "release_sha256": "9deea06b069b1e8dd93d8f487a2534abb181db5d3223f0005e5ac7626a868fe8",
-      "changes": "None; byte-preserved"
+      "release_sha256": "1fc3f614abfaa47e09d3d1e8b21c353826eebf8bbf17726e9b4e811793e2647f",
+      "changes": "Added links to public pharmacovigilance and methods repositories."
     },
     {
       "path": "favicon.svg",
