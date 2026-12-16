@@ -40,9 +40,9 @@
     },
     {
       "path": "index.html",
-      "bytes": 6864,
-      "sha256": "559922d938dfbd7508b227e6effd5c17c85cdbeb7c6c433aa6ff5b69a8e966cb",
-      "git_blob": "2e8c3cdaaa372976413def7cddba7bec8e39f743"
+      "bytes": 6781,
+      "sha256": "5cef543e3c1b85cf4c22a7a43e58e4248512087745b9e105a0f9295f92355f62",
+      "git_blob": "d421540b3d3e2af2017aa74ae075d3df8b96ab53"
     },
     {
       "path": "LICENSE",
@@ -59,8 +59,8 @@
     {
       "path": "SOURCE_PROVENANCE.json",
       "bytes": 667,
-      "sha256": "f59fd95e4383d519f3506d145c4fd9784beee316d861ec88168b0da423b870a7",
-      "git_blob": "29b1c2c72c147b8e7578c62569273ab709ada960"
+      "sha256": "c08408b3cb29165ce11dce0eb00db656760450a6e4c4dbd5e0b52c6dc37c41c0",
+      "git_blob": "3714367179efd68564fc10e1000809c6c8c8a4ce"
     },
     {
       "path": "tests/test_static_site.py",
