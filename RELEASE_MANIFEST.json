@@ -22,9 +22,9 @@
     },
     {
       "path": "DATA_AVAILABILITY.md",
-      "bytes": 718,
-      "sha256": "27304778c8607892294944f15687b6855904ff2255970093e817e33c963cdf6c",
-      "git_blob": "3bd577d3d8873299be009b7bc09e3aba748b2540"
+      "bytes": 695,
+      "sha256": "09cd0b96cbf15114bb2cadbdced848610452bb9fe72aaecc504536695a7ca42a",
+      "git_blob": "7da8a440d96e5ab5b681dc89a8fc030787acac82"
     },
     {
       "path": "docs/VERIFICATION.md",
@@ -40,9 +40,9 @@
     },
     {
       "path": "index.html",
-      "bytes": 6781,
-      "sha256": "5cef543e3c1b85cf4c22a7a43e58e4248512087745b9e105a0f9295f92355f62",
-      "git_blob": "d421540b3d3e2af2017aa74ae075d3df8b96ab53"
+      "bytes": 7304,
+      "sha256": "c876c832bb72e5b5b68ca844f7579589e6954ff064c77aabb28a6be832b1c13f",
+      "git_blob": "d9fd3019ace4c9fdf88b12f54828c97de369775d"
     },
     {
       "path": "LICENSE",
@@ -52,9 +52,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 3555,
-      "sha256": "bc90590481ed4591bf1770d0be1eb4a0b98d38ca4ab2b9edc4337d77c4c04439",
-      "git_blob": "1894f16f8639e2e0b758bbe89d099dbfb1a8c796"
+      "bytes": 3702,
+      "sha256": "98e4a1a8c74b4cb2d33cbf6d96f3c207fdeae665ba4081227273506fba5e4bff",
+      "git_blob": "1081ba0df987821b314442535fddb0bc6d6f8ddd"
     },
     {
       "path": "SOURCE_PROVENANCE.json",
@@ -67,6 +67,12 @@
       "bytes": 1712,
       "sha256": "829004fbfec13087213fb84820ec15fb768def60517d8e9e78b8122b1c15b4fe",
       "git_blob": "619ebf4afbef494aaeaea76287382b2da3c97436"
+    },
+    {
+      "path": ".github/workflows/verification.yml",
+      "bytes": 2024,
+      "sha256": "db79a09c1038642ae884a81f4c06911674227d3764f8972ce6d2258db268033f",
+      "git_blob": "855ad0a6e656440fed6a931f4722256eac448854"
     }
   ]
 }

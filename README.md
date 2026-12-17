@@ -18,12 +18,11 @@ python -m http.server 8000 --bind 127.0.0.1
 ```
 
 Then open http://127.0.0.1:8000. This serves only the local static files until stopped.
-No deployment or change to the existing hosted website occurs by publishing this source.
+[Visit the academic website](https://ahmedalaqab33-source.github.io/ahmed-alaqab-academic-website/). The GitHub Pages workflow tests the page and publishes only index.html and favicon.svg after a successful main-branch check.
 
 ## Content and verification scope
 
-The HTML and favicon are preserved byte-for-byte from the owner's prior website source.
-The page is a historical snapshot and currently lists only the earlier CSV pipeline.
+The page links the aggregate pharmacovigilance verification, review quality tools and selected publications. Source provenance describes the earlier snapshot. Check the release manifest for the current files.
 Biography/publication metadata are owner-supplied; this code release does not independently
 certify credentials, authorship, journal acceptance or DOI availability. External DOI retrieval
 was unavailable during this review, so external-link availability is not claimed as tested.
@@ -35,8 +34,7 @@ or cross-browser audit. Manual review before any later deployment remains approp
 
 ## Attribution, data and maintenance
 
-MIT license, copyright Ahmed Alaqab; external destinations retain their own terms. Hosting
-configuration and prior Git history are excluded. SOURCE_PROVENANCE.json records source hashes.
+MIT license, copyright Ahmed Alaqab; external destinations retain their own terms. The Pages workflow is included. SOURCE_PROVENANCE.json records source hashes.
 No scientific validation is claimed for this communication artifact. Cite the repository and
 commit if reusing its code; no research DOI is assigned. Use GitHub Issues for maintenance.
 
