@@ -39,3 +39,26 @@ MIT license, copyright Ahmed Alaqab; external destinations retain their own term
 configuration and prior Git history are excluded. SOURCE_PROVENANCE.json records source hashes.
 No scientific validation is claimed for this communication artifact. Cite the repository and
 commit if reusing its code; no research DOI is assigned. Use GitHub Issues for maintenance.
+
+## Check the site before hosting
+
+Run the static tests before starting the loopback server. Then use Tab to reach the skip link and follow Projects, Publications and Contact at a narrow viewport. A section link should move focus or scroll to its target without a network request. External profile links require a separate online check. Passing the local checks says nothing about the availability of a deployed site.
+
+### Verify the downloaded files
+
+In a fresh checkout, run this optional Python 3.9+ check from the repository root using the standard library. It compares listed files byte for byte, including line endings. It cannot authenticate the manifest itself or detect extra files. Compare the commit with the intended revision independently.
+
+~~~python
+from pathlib import Path
+import hashlib, json
+
+files = json.loads(Path("RELEASE_MANIFEST.json").read_text(encoding="utf-8"))["files"]
+for item in files:
+    path = Path(item["path"])
+    if path.is_absolute() or ".." in path.parts or not path.is_file():
+        raise SystemExit(f"Check path: {path}")
+    data = path.read_bytes()
+    if len(data) != item["bytes"] or hashlib.sha256(data).hexdigest() != item["sha256"]:
+        raise SystemExit(f"Content differs: {path}")
+print(f"Matched {len(files)} listed files")
+~~~
