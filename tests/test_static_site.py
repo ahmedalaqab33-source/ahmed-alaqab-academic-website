@@ -25,4 +25,12 @@ class StaticSite(unittest.TestCase):
  def test_identity_and_safe_link_schemes(self):
   self.assertIn('Ahmed Alaqab',self.text)
   self.assertTrue(all(x.startswith(('https://','mailto:','#')) for x in self.page.links))
+ def test_four_verified_publication_dois(self):
+  dois={x for x in self.page.links if x.startswith('https://doi.org/')}
+  self.assertEqual(dois,{'https://doi.org/10.1186/s40360-026-01300-2','https://doi.org/10.1186/s12911-026-03769-7','https://doi.org/10.1186/s12909-026-10145-6','https://doi.org/10.1186/s12872-026-06398-0'})
+ def test_research_portfolio_and_privacy(self):
+  self.assertEqual(sum(1 for t,a in self.page.attrs if t=='article' and a.get('class')=='project'),7)
+  self.assertNotIn('github.com/ahmedalaqab33-source/warfarin-inr-prediction',self.text)
+  self.assertIn('Private research materials remain restricted',self.text)
+  self.assertNotIn('MIMIC-IV',self.text)
 if __name__=='__main__':unittest.main()
