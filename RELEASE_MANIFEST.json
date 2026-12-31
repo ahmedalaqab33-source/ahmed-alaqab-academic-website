@@ -40,9 +40,9 @@
     },
     {
       "path": "index.html",
-      "bytes": 7304,
-      "sha256": "c876c832bb72e5b5b68ca844f7579589e6954ff064c77aabb28a6be832b1c13f",
-      "git_blob": "d9fd3019ace4c9fdf88b12f54828c97de369775d"
+      "bytes": 9824,
+      "sha256": "985b7d9b08547242786d3afc8d01bf78df396b77e7a45857ea1f47b6cb39cc23",
+      "git_blob": "b06becbbae0a27d0e1bc89a5cd1f64b558c16f8d"
     },
     {
       "path": "LICENSE",
@@ -64,9 +64,9 @@
     },
     {
       "path": "tests/test_static_site.py",
-      "bytes": 1712,
-      "sha256": "829004fbfec13087213fb84820ec15fb768def60517d8e9e78b8122b1c15b4fe",
-      "git_blob": "619ebf4afbef494aaeaea76287382b2da3c97436"
+      "bytes": 2392,
+      "sha256": "80e26d1c918e6a20c5cb44b4e8859684f855fbccc2cf9ae3a301599d0dc08199",
+      "git_blob": "e59475a438c498afa47536f43f5d240d1aa11c07"
     },
     {
       "path": ".github/workflows/verification.yml",
